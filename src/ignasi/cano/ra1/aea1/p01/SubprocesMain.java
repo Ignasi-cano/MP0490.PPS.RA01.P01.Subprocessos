@@ -1,4 +1,4 @@
-package app;
+package ignasi.cano.ra1.aea1.p01;
 
 import java.io.File;
 import java.util.Scanner;
